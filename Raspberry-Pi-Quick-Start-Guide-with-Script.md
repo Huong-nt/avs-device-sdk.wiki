@@ -25,7 +25,7 @@ Starting with v1.10.0 of the SDK, we require that:
 
 ## Register a product  
 
-Before we get started, you'll need to register a device and create a security profile at developer.amazon.com. [Click here](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile) for step-by-step instructions.
+Before we get started, you'll need to register a device and create a security profile at developer.amazon.com. [Click here](https://github.com/Huong-nt/avs-device-sdk/wiki/Create-Security-Profile) for step-by-step instructions.
 
 If you already have a registered product that you can use for testing, feel free to skip ahead.
 
