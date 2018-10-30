@@ -38,9 +38,9 @@ If you already have a registered product that you can use for testing, feel free
 
 2. Download the installation and configuration scripts. We recommend running these commands from the home directory (`~/`) or Desktop; however, you can run the script anywhere.  
     ```sh
-    wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/setup.sh \
-    wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/genConfig.sh \
-    wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/pi.sh
+    wget https://raw.githubusercontent.com/huong-nt/avs-device-sdk/master/tools/Install/setup.sh \
+    wget https://raw.githubusercontent.com/huong-nt/avs-device-sdk/master/tools/Install/genConfig.sh \
+    wget https://raw.githubusercontent.com/huong-nt/avs-device-sdk/master/tools/Install/pi.sh
     ```
 3. Move the **config.json** file that you downloaded when you [created your Security Profile](https://github.com/Huong-nt/avs-device-sdk/wiki/Create-Security-Profile) to your home directory.
 
