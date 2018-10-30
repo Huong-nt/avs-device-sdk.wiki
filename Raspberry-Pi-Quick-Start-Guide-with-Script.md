@@ -42,7 +42,7 @@ If you already have a registered product that you can use for testing, feel free
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/genConfig.sh \
     wget https://raw.githubusercontent.com/alexa/avs-device-sdk/master/tools/Install/pi.sh
     ```
-3. Move the **config.json** file that you downloaded when you [created your Security Profile](https://github.com/alexa/avs-device-sdk/wiki/Create-Security-Profile#create-a-security-profile) to your home directory.
+3. Move the **config.json** file that you downloaded when you [created your Security Profile](https://github.com/Huong-nt/avs-device-sdk/wiki/Create-Security-Profile) to your home directory.
 
 4. Run the setup script with `config.json` and the `{device serial number, ex. 123456}` as arguments.
 
